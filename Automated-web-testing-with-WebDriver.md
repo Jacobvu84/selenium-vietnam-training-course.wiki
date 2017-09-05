@@ -42,4 +42,10 @@ If you have a web test, a web application where the user interacts with the syst
 
 3/ In BDD we talk a lot about executable specifications or requirements that we can express in the form of automated tests.
 
-Now executable specifications don't have to be as web tests and many don't. But when you write a good automated test that illustrates how a user uses the application to achieve a goal the test report that's generated from that test demonstrates that what the application does and really acts
+Now executable specifications don't have to be as web tests and many don't. But when you write a good automated test that illustrates how a user uses the application to achieve a goal the test report that's generated from that test demonstrates that what the application does and really acts as a form of documentation for the user, for BAs, for testers, for product owners, for everyone outside the development circle, it's hugely valuable. But web tests aren't without their costs.
+
+**The costs of automated web tests**
+
+*Hard to write - Web tests take skill and time to write well*
+
+Web tests or end to end tests in general are some of the hardest tests, the most technical tests that you'll ever write. But in a typical business application at least if you wanna write them well
