@@ -30,4 +30,13 @@ Now in this particular module, we're going to start off by looking at the role o
 
 But before we start we wanna think about what are the advantages of web tests ? Why would we wanna write web tests as opposed to just testing things manually?
 
+**Why write automated web tests?**
+1/ now one of the biggest obvious advantages of writing automated web tests is that it helps you avoid regressions. It helps you enable faster and safer delivery of code into production.
+
+Regressions are often hard to find. And testing the whole system manually can take a very long time. Whatever we can do to automate these checks. The checks that the manual testers would normally need to do saves time in the long run and this in itself is a huge benefit. But it's not the only one.
+
+2/ Another advantage is that web tests will generally test from the point of view of the end user. The test how the user interacts with the system to achieve a goal. And this sort of test is much more valuabel then testing individual classes and components. Now that's not to say that unit testing is not useful. On the contrary, unit testing is an essential part of the development process and should be the majority of the test in a project. But end to end test give a perspective that unit tests can't.
+
+If you have a web test, a web application where the user interacts with the system through a browser than you can only really reproduce the end to end experience through web tests.
+
 
