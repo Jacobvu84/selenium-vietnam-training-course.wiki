@@ -23,7 +23,11 @@ Finally, We will learn how to build on the knowledge that you've already learned
 * Selenium Architecture
 * Selenium demo
 
+Now in this particular module, we're going to start off by looking at the role of automated testing in modern software development. We'll look at the open source library Selenium, and see how it works. And look at its architecture a little bit. And finally, we're going to have a look at some Selenium code in action. 
 
-Now in this particular module, we're going to start off by looking at the role of automated testing in modern software development. We'll look at the open source library Selenium, and see how it works. And look at its architecture a little bit. And finally, we're going to have a look at some Selenium code in action. But before we start we wanna think about what are the advantages of web tests ?
+
+
+
+But before we start we wanna think about what are the advantages of web tests ? Why would we wanna write web tests as opposed to just testing things manually?
 
 
