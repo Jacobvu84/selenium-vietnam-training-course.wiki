@@ -31,6 +31,7 @@ Now in this particular module, we're going to start off by looking at the role o
 But before we start we wanna think about what are the advantages of web tests ? Why would we wanna write web tests as opposed to just testing things manually?
 
 **Why write automated web tests?**
+
 1/ now one of the biggest obvious advantages of writing automated web tests is that it helps you avoid regressions. It helps you enable faster and safer delivery of code into production.
 
 Regressions are often hard to find. And testing the whole system manually can take a very long time. Whatever we can do to automate these checks. The checks that the manual testers would normally need to do saves time in the long run and this in itself is a huge benefit. But it's not the only one.
@@ -39,4 +40,6 @@ Regressions are often hard to find. And testing the whole system manually can ta
 
 If you have a web test, a web application where the user interacts with the system through a browser than you can only really reproduce the end to end experience through web tests.
 
+3/ In BDD we talk a lot about executable specifications or requirements that we can express in the form of automated tests.
 
+Now executable specifications don't have to be as web tests and many don't. But when you write a good automated test that illustrates how a user uses the application to achieve a goal the test report that's generated from that test demonstrates that what the application does and really acts
