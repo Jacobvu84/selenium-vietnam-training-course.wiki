@@ -1,7 +1,11 @@
 https://github.com/serenity-bdd/serenity-documentation/blob/master/src/asciidoc/system-props.adoc
-
 https://fasterchaos.svbtle.com/journey-pattern
-
 https://www.slideshare.net/RiverGlide/a-journey-beyond-the-page-object-pattern
-
 https://www.slideshare.net/wakaleo/serenity-and-the-journey-pattern
+http://thucydides.info/docs/serenity-staging/
+http://thucydides.info/docs/thucydides/index.html
+https://github.com/serenity-bdd/serenity-documentation/blob/master/src/asciidoc/page-objects.adoc
+http://thucydides-webtests.com/
+https://github.com/serenity-bdd/serenity-documentation/blob/master/src/asciidoc/screenshots.adoc
+https://github.com/cucumber/cucumber/wiki
+http://wakaleo.com/
