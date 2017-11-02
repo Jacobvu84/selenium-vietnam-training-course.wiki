@@ -28,10 +28,10 @@ This will not keep our old commits history around. But if this doesn't work, try
 git clone https://github.com/vuthelinh/selenium-vietnam-training-course.git
 
 # Since all of the commits history are in the `.git` folder, we have to remove it:
-cd myproject
+cd selenium-vietnam-training-course
 
 # And delete the `.git` folder:
-git rm -rf .git
+rm -rf .git
 
 # Now, re-initialize the repository:
 git init
