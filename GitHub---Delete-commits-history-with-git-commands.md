@@ -1,4 +1,4 @@
-First Method
+#First Method
 
 Deleting the .git folder may cause problems in our git repository. If we want to delete all of our commits history, but keep the code in its current state, try this:
 ```
@@ -19,9 +19,10 @@ git branch -m master
 
 # Finally, force update to our repository:
 git push -f origin master
-This will not keep our old commits history around. But if this doesn't work, try the next method below.
 ```
-Second Method
+This will not keep our old commits history around. But if this doesn't work, try the next method below.
+
+#Second Method
 ```
 # Clone the project, e.g. `selenium-vietnam-training-course` is my project repository:
 git clone https://github.com/vuthelinh/selenium-vietnam-training-course.git
@@ -44,5 +45,5 @@ git commit -am "Initial commit"
 
 # Force push update to the master branch of our project repository:
 git push -f origin master
-``
+```
 NOTE: You might need to provide the credentials for your GitHub account.
